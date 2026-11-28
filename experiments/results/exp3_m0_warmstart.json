@@ -1,0 +1,37 @@
+{
+  "model": "Qwen/Qwen2.5-Coder-1.5B",
+  "quant": "bf16",
+  "n_tasks": 16,
+  "arms": {
+    "context": {
+      "acc": 0.75,
+      "n": 16,
+      "mean_margin": 0.1701,
+      "lat_ms_mean": 37.36
+    },
+    "slot_zero": {
+      "acc": 0.25,
+      "n": 16,
+      "mean_margin": -0.1524,
+      "lat_ms_mean": 119.03
+    },
+    "slot_warm": {
+      "acc": 0.6875,
+      "n": 16,
+      "mean_margin": 0.2069,
+      "lat_ms_mean": 50.07
+    },
+    "no_doc": {
+      "acc": 0.25,
+      "n": 16,
+      "mean_margin": -0.1524,
+      "lat_ms_mean": 26.09
+    }
+  },
+  "delta_ratio": {
+    "mean": 0.364,
+    "max": 0.9066,
+    "min": 0.1327,
+    "n": 896
+  }
+}

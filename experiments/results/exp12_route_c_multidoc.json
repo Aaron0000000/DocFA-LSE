@@ -1,0 +1,93 @@
+{
+  "model": "Qwen/Qwen2.5-Coder-1.5B",
+  "rank": 12,
+  "n_params": 3268608,
+  "steps": 800,
+  "train_time_s": 122.5,
+  "peak_vram_gb": 3.59,
+  "loss_curve": [
+    {
+      "step": 100,
+      "loss": 0.2351
+    },
+    {
+      "step": 200,
+      "loss": 0.0386
+    },
+    {
+      "step": 300,
+      "loss": 0.028
+    },
+    {
+      "step": 400,
+      "loss": 0.0229
+    },
+    {
+      "step": 500,
+      "loss": 0.0183
+    },
+    {
+      "step": 600,
+      "loss": 0.002
+    },
+    {
+      "step": 700,
+      "loss": 0.0034
+    },
+    {
+      "step": 800,
+      "loss": 0.0015
+    }
+  ],
+  "eval_unseen": {
+    "lse_A": {
+      "gold": 1.0,
+      "b_same_year": 0.0,
+      "prev_year": 0.0,
+      "other_number": 0.0,
+      "no_number": 0.0,
+      "lat_ms_mean": 476.5
+    },
+    "lse_AB": {
+      "gold": 1.0,
+      "b_same_year": 0.0,
+      "prev_year": 0.0,
+      "other_number": 0.0,
+      "no_number": 0.0,
+      "lat_ms_mean": 456.9
+    },
+    "lse_BA": {
+      "gold": 1.0,
+      "b_same_year": 0.0,
+      "prev_year": 0.0,
+      "other_number": 0.0,
+      "no_number": 0.0,
+      "lat_ms_mean": 460.6
+    },
+    "lse_ABC_pos0": {
+      "gold": 0.9833,
+      "b_same_year": 0.0,
+      "prev_year": 0.0,
+      "other_number": 0.0167,
+      "no_number": 0.0,
+      "lat_ms_mean": 445.5
+    },
+    "lse_ABC_pos1": {
+      "gold": 1.0,
+      "b_same_year": 0.0,
+      "prev_year": 0.0,
+      "other_number": 0.0,
+      "no_number": 0.0,
+      "lat_ms_mean": 430.7
+    },
+    "lse_ABC_pos2": {
+      "gold": 1.0,
+      "b_same_year": 0.0,
+      "prev_year": 0.0,
+      "other_number": 0.0,
+      "no_number": 0.0,
+      "lat_ms_mean": 423.4
+    }
+  },
+  "wall_time_s": 314.8
+}

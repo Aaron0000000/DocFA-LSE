@@ -1,0 +1,34 @@
+# Python & build artifacts
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+pytest-cache-files-*/
+.tmp/
+torchinductor_*/
+
+# Large model checkpoints & training runs (upload via GitHub Releases / HF Hub)
+*.pt
+*.pth
+*.safetensors
+*.bin
+runs/
+*.jsonl
+
+# Personal / local draft logs
+完整训练过程记录.md
+完整训练过程记录.docx
+试验记录/
+paper/DocFA_LSE_Paper.docx
+paper/DocFA_LSE_Paper_v2.docx
+paper/DocFA_LSE_Paper_Final.docx
+~$*.docx
+
+# OS & editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

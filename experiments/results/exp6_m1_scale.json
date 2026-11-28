@@ -1,0 +1,124 @@
+{
+  "results": {
+    "uniform_1": {
+      "same": {
+        "acc": 0.5333,
+        "margin": 0.0318
+      },
+      "bullet": {
+        "acc": 0.4667,
+        "margin": 0.0096
+      },
+      "stats": {
+        "mean": 1.0,
+        "min": 1.0,
+        "max": 1.0
+      }
+    },
+    "uniform_2": {
+      "same": {
+        "acc": 0.4833,
+        "margin": 0.044
+      },
+      "bullet": {
+        "acc": 0.4333,
+        "margin": -0.0752
+      },
+      "stats": {
+        "mean": 2.0,
+        "min": 2.0,
+        "max": 2.0
+      }
+    },
+    "uniform_3": {
+      "same": {
+        "acc": 0.5333,
+        "margin": 0.0216
+      },
+      "bullet": {
+        "acc": 0.4,
+        "margin": -0.0823
+      },
+      "stats": {
+        "mean": 3.0,
+        "min": 3.0,
+        "max": 3.0
+      }
+    },
+    "uniform_4": {
+      "same": {
+        "acc": 0.4667,
+        "margin": 0.0166
+      },
+      "bullet": {
+        "acc": 0.4,
+        "margin": -0.0919
+      },
+      "stats": {
+        "mean": 4.0,
+        "min": 4.0,
+        "max": 4.0
+      }
+    },
+    "uniform_6": {
+      "same": {
+        "acc": 0.4833,
+        "margin": 0.0283
+      },
+      "bullet": {
+        "acc": 0.4333,
+        "margin": -0.0876
+      },
+      "stats": {
+        "mean": 6.0,
+        "min": 6.0,
+        "max": 6.0
+      }
+    },
+    "uniform_8": {
+      "same": {
+        "acc": 0.4667,
+        "margin": 0.0239
+      },
+      "bullet": {
+        "acc": 0.4167,
+        "margin": -0.0845
+      },
+      "stats": {
+        "mean": 8.0,
+        "min": 8.0,
+        "max": 8.0
+      }
+    },
+    "trained": {
+      "same": {
+        "acc": 1.0,
+        "margin": 1.7872
+      },
+      "bullet": {
+        "acc": 0.9833,
+        "margin": 1.9847
+      },
+      "stats": {
+        "mean": 0.935,
+        "min": -6.102,
+        "max": 9.058
+      }
+    },
+    "abs_trained": {
+      "same": {
+        "acc": 0.6667,
+        "margin": 0.4696
+      },
+      "bullet": {
+        "acc": 0.7,
+        "margin": 0.6045
+      },
+      "stats": {
+        "mean": 1.543,
+        "min": 0.001,
+        "max": 9.058
+      }
+    }
+  }
+}

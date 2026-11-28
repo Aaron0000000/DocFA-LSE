@@ -1,0 +1,85 @@
+{
+  "results": {
+    "warm": {
+      "same": {
+        "acc": 0.5333,
+        "margin": 0.0318
+      },
+      "bullet": {
+        "acc": 0.4667,
+        "margin": 0.0096
+      },
+      "gate_stats": {
+        "mean": 1.0,
+        "min": 1.0,
+        "max": 1.0
+      }
+    },
+    "trained": {
+      "same": {
+        "acc": 1.0,
+        "margin": 1.7872
+      },
+      "bullet": {
+        "acc": 0.9833,
+        "margin": 1.9847
+      },
+      "gate_stats": {
+        "mean": 0.935,
+        "min": -6.102,
+        "max": 9.058
+      }
+    },
+    "clamp01": {
+      "same": {
+        "acc": 0.55,
+        "margin": 0.2542
+      },
+      "bullet": {
+        "acc": 0.6,
+        "margin": 0.2762
+      },
+      "gate_stats": {
+        "mean": 0.595,
+        "min": 0.0,
+        "max": 1.0
+      }
+    },
+    "binary": {
+      "same": {
+        "acc": 0.6333,
+        "margin": 0.2133
+      },
+      "bullet": {
+        "acc": 0.5833,
+        "margin": 0.1262
+      },
+      "gate_stats": {
+        "mean": 0.601,
+        "min": 0.0,
+        "max": 1.0
+      }
+    },
+    "context": {
+      "same": {
+        "acc": 0.8667,
+        "margin": 0.3554
+      },
+      "bullet": {
+        "acc": 0.8667,
+        "margin": 0.4164
+      }
+    },
+    "no_doc": {
+      "same": {
+        "acc": 0.5167,
+        "margin": -0.0075
+      },
+      "bullet": {
+        "acc": 0.55,
+        "margin": 0.0221
+      }
+    }
+  },
+  "steps": 1200
+}

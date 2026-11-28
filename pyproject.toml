@@ -1,0 +1,21 @@
+[project]
+name = "docfa-lse"
+version = "0.2.0"
+description = "DocFA-LSE: Pluggable Full-Attention Document Memory for AI Agents — Save 86% Context Without Losing Exact Precision"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+dependencies = ["torch>=2.1"]
+
+[project.urls]
+Homepage = "https://github.com/Aaron0000000/DocFA-LSE"
+Repository = "https://github.com/Aaron0000000/DocFA-LSE"
+
+[project.optional-dependencies]
+hf = ["transformers>=4.40"]
+dev = ["pytest>=8.0"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-q -p no:cacheprovider"

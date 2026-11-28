@@ -1,0 +1,76 @@
+{
+  "base": {
+    "lse_A": {
+      "gold": 0.9167,
+      "b_same_year": 0.0,
+      "prev_year": 0.0,
+      "other_number": 0.0833,
+      "no_number": 0.0
+    },
+    "lse_AB": {
+      "gold": 0.2,
+      "b_same_year": 0.6333,
+      "prev_year": 0.05,
+      "other_number": 0.1167,
+      "no_number": 0.0
+    },
+    "lse_BA": {
+      "gold": 0.7667,
+      "b_same_year": 0.15,
+      "prev_year": 0.0,
+      "other_number": 0.0833,
+      "no_number": 0.0
+    },
+    "lse_AB_strip_b0": {
+      "gold": 0.2333,
+      "b_same_year": 0.7,
+      "prev_year": 0.0,
+      "other_number": 0.0667,
+      "no_number": 0.0
+    },
+    "lse_AB_selector": {
+      "gold": 0.9167,
+      "b_same_year": 0.0,
+      "prev_year": 0.0,
+      "other_number": 0.0833,
+      "no_number": 0.0
+    }
+  },
+  "lora": {
+    "lse_A": {
+      "gold": 0.6833,
+      "b_same_year": 0.0,
+      "prev_year": 0.0,
+      "other_number": 0.3167,
+      "no_number": 0.0
+    },
+    "lse_AB": {
+      "gold": 0.6833,
+      "b_same_year": 0.3,
+      "prev_year": 0.0,
+      "other_number": 0.0167,
+      "no_number": 0.0
+    },
+    "lse_BA": {
+      "gold": 0.2167,
+      "b_same_year": 0.7833,
+      "prev_year": 0.0,
+      "other_number": 0.0,
+      "no_number": 0.0
+    },
+    "lse_AB_strip_b0": {
+      "gold": 0.7333,
+      "b_same_year": 0.25,
+      "prev_year": 0.0,
+      "other_number": 0.0167,
+      "no_number": 0.0
+    },
+    "lse_AB_selector": {
+      "gold": 0.6833,
+      "b_same_year": 0.0,
+      "prev_year": 0.0,
+      "other_number": 0.3167,
+      "no_number": 0.0
+    }
+  }
+}
