@@ -4,6 +4,7 @@
 
 > **解决 AI Agent 核心上下文痛点**：Agent 在多步任务、多文档核验与长程多轮对话中，把读过的文档全留上下文会引发**上下文爆炸、延迟飙升与注意力污染**，而做摘要压缩或稀疏 KV 淘汰（如 H2O）又会让精确数字/条款细节归零（0.0%~1.8%）。**DocFA-LSE** 将每篇文档离线独立编码为**可按需挂载/卸载（Plug & Unplug）的只读全量 KV 记忆槽**——Agent 不用时一键卸载（$g=0$，0 token / 0 显存 / 0 干扰），需要时 7.6 ms 挂载进原生全注意力精确读取，**省下 86.4% 活跃上下文与显存、端到端提速 8.28×，同时守住 96.3% ~ 100.0% 精确输出**。
 
+[![Hugging Face Weights](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-DocFA--LSE%20Weights-yellow)](https://huggingface.co/junpuyang/DocFA-LSE-Qwen2.5-Coder-1.5B)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-green.svg)](https://www.python.org/)
 [![PyTorch 2.1+](https://img.shields.io/badge/PyTorch-2.1%2B-orange.svg)](https://pytorch.org/)
@@ -161,8 +162,9 @@ python experiments/exp12_train_route_c_multidoc.py --steps 800
 
 ---
 
-## Paper & Documentation / 论文与文档
+## Paper, Weights & Documentation / 论文、权重与文档
 
+- **Pretrained LoRA Weights (Hugging Face)**: [`junpuyang/DocFA-LSE-Qwen2.5-Coder-1.5B`](https://huggingface.co/junpuyang/DocFA-LSE-Qwen2.5-Coder-1.5B) (`.pt` & `.safetensors`)
 - **Full Paper (Markdown)**: [`paper/DocFA_LSE_Paper.md`](paper/DocFA_LSE_Paper.md)
 - **Full Paper (Word `.docx`)**: [`paper/DocFA_LSE_Paper_Agent.docx`](paper/DocFA_LSE_Paper_Agent.docx)
 - **Complete Research Archive**: [`DocFA实验全记录汇总.md`](DocFA实验全记录汇总.md)
